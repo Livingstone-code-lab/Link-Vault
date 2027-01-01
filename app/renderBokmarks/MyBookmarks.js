@@ -58,25 +58,25 @@ return (
       className="w-full border border-[#E8E6DF] bg-white rounded-lg px-4 py-3 text-sm outline-none focus:border-[#405C49] placeholder:text-gray-400"
     />
 
-    <div className="flex flex-wrap items-center gap-2 mt-3">
+    <div className="flex flex-nowrap items-center gap-2 mt-3 overflow-x-auto shrink-0">
 
-      <button value="All" onClick={(e) => setFilter(e.target.value)} className={`border border-[#E8E6DF] ${filter === "All" ? "bg-green-400 text-white" : "text-gray-600"} px-3 py-1.5 rounded-full text-xs hover:bg-[#E7EDE5]`}>
+      <button value="All" onClick={(e) => setFilter(e.target.value)} className={`border border-[#E8E6DF] ${filter === "All" ? "bg-gray-300 text-gray-600" : "text-gray-600"} px-3 py-1.5 rounded-full text-xs hover:bg-[#E7EDE5]`}>
         All
       </button>
 
-      <button value="Development" onClick={(e) => setFilter(e.target.value)} className={`border border-[#E8E6DF] ${filter === "Development" ? "bg-green-400 text-white" : "text-gray-600"} px-3 py-1.5 rounded-full text-xs hover:bg-[#E7EDE5]`}>
+      <button value="Development" onClick={(e) => setFilter(e.target.value)} className={`border border-[#E8E6DF] ${filter === "Development" ? "bg-gray-300 text-gray-600" : "text-gray-600"} px-3 py-1.5 rounded-full text-xs hover:bg-[#E7EDE5]`}>
         Development
       </button>
 
-      <button value="Design" onClick={(e) => setFilter(e.target.value)} className={`border border-[#E8E6DF] ${filter === "Design" ? "bg-green-400 text-white" : "text-gray-600"} px-3 py-1.5 rounded-full text-xs hover:bg-[#E7EDE5]`}>
+      <button value="Design" onClick={(e) => setFilter(e.target.value)} className={`border border-[#E8E6DF] ${filter === "Design" ? "bg-gray-300 text-gray-600" : "text-gray-600"} px-3 py-1.5 rounded-full text-xs hover:bg-[#E7EDE5]`}>
         Design
       </button>
 
-      <button value="Learning" onClick={(e) => setFilter(e.target.value)} className={`border border-[#E8E6DF] ${filter === "Learning" ? "bg-green-400 text-white" : "text-gray-600"} px-3 py-1.5 rounded-full text-xs hover:bg-[#E7EDE5]`}>
+      <button value="Learning" onClick={(e) => setFilter(e.target.value)} className={`border border-[#E8E6DF] ${filter === "Learning" ? "bg-gray-300 text-gray-600" : "text-gray-600"} px-3 py-1.5 rounded-full text-xs hover:bg-[#E7EDE5]`}>
         Learning
       </button>
 
-      <button value="Inspiration" onClick={(e) => setFilter(e.target.value)} className={`border border-[#E8E6DF] ${filter === "Inspiration" ? "bg-green-400 text-white" : "text-gray-600"} px-3 py-1.5 rounded-full text-xs hover:bg-[#E7EDE5]`}>
+      <button value="Inspiration" onClick={(e) => setFilter(e.target.value)} className={`border border-[#E8E6DF] ${filter === "Inspiration" ? "bg-gray-300 text-gray-600" : "text-gray-600"} px-3 py-1.5 rounded-full text-xs hover:bg-[#E7EDE5]`}>
         Inspiration
       </button>
 
